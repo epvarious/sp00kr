@@ -12,7 +12,50 @@ Sp00kR combines real hardware sensor inputs (NFC, 125 kHz RFID, Sub-GHz radio RS
 * **SAM Speech Synthesis & 2-Word Breakthroughs:** Speaks words aloud using a built-in SAM voice engine with real-time sensor modulation (`MOD`) and rare 2-word breakthrough phrases during intense energy surges.
 * **4 Built-In Dictionaries + Custom SD Word Lists:** Includes **400 built-in words** across four themed banks (`CLASSIC`, `DARK`, `SPIRIT`, `CRYPTIC`), an intelligent `AUTO` selector, a custom `SELECT` checklist mode to toggle individual banks on or off, and support for your own `words.txt` on the SD card.
 * **In-App Session Log Viewer:** Logs timestamped words, energy/surge readings, temperature, cold-spot flags, and active banks to `/ext/apps_data/sp00kr/session_log.txt`, with a built-in pop-up viewer to browse or clear logs directly on your Flipper.
-* **Reactive Skull Animations:** Features a rotating 3D wireframe/solid skull boot screen and reactive chattering pixel-art skulls across tabs (toggleable via `GFX`).
+* **Reactive Skull Animations:** Features reactive chattering pixel-art skulls across tabs (toggleable via `GFX`).
+
+---
+
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/39c088f8-4c41-497d-80fb-b662c6918a0a" alt="Sp00kR 3D Spinning Skull Boot Screen" width="195" /><br />
+      <sub><b>Title Screen</b></sub>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/75e9c2a4-1bea-48b8-badb-7edcf7f1e4ef" alt="SENSE Tab K-II Arc Gauge" width="195" /><br />
+      <sub><b>SENSE — EMF &amp; Thermal</b></sub>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/9a7f9ae5-5d35-4f6f-b4b1-944b699c2645" alt="SENSE Tab Active Spike and Mini-Skull" width="195" /><br />
+      <sub><b>SENSE — Spike &amp; Peak Alert</b></sub>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/6c8c4208-1912-417c-8803-a7e989d0d75f" alt="BOX Tab Sub-GHz Spirit Box Sweep" width="195" /><br />
+      <sub><b>BOX — Sub-GHz Spirit Box</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/fa68b3df-24bd-43e5-8529-30d4be2f871a" alt="VOICE Tab with Reactive Skull and Marquee" width="195" /><br />
+      <sub><b>VOICE — Spirit Speech</b></sub>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/54f899b5-8ff3-49c9-94c0-973a0c69898e" alt="CFG Tab Voice and Bank Configuration" width="195" /><br />
+      <sub><b>CFG — SAM &amp; Bank Settings</b></sub>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/acb37c23-e6b1-4c14-afcc-c0b1c097f989" alt="SELECT Word Bank Checklist Pop-Up" width="195" /><br />
+      <sub><b>BANK: SELECT Checklist</b></sub>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/c320daef-bb58-4352-a94f-5b292a8db2f1" alt="In-App Session Log Viewer Modal" width="195" /><br />
+      <sub><b>Session Log Viewer</b></sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -36,7 +79,7 @@ Sweeps across `300 MHz`, `433 MHz`, and `868 MHz` bands, locking onto sudden RSS
 * **OK:** Toggle sweep pause (`HOLD` / `SWEEP`).
 
 ### 3. `VOICE` — Direct Spirit Communication
-Displays incoming words with a live audio waveform, a reactive 20×20 skull, and an auto-scrolling 3-word transcript along the bottom.
+Displays incoming words with a live audio waveform, a reactive chattering skull, <b>Ovilus</b>-style classic SAM speech, and an auto-scrolling 3-word transcript along the bottom.
 * **OK:** Ask a question (`?`) and wait for a timed reply.
 * **Up / Down:** Quick-adjust SAM **Pitch** (`40–150`).
 * **Hold Up / Down:** Quick-adjust SAM **Speed** (`50–130`).
@@ -72,7 +115,7 @@ You can edit or replace this file with your own custom word list—**one word or
 ## Installation
 
 ### Pre-Built `.fap`
-1. Download `sp00kr.fap` from the [Releases](https://github.com) page.
+1. Download `sp00kr.fap` from the [Releases](https://github.com/epvarious/sp00kr/releases) page.
 2. Copy `sp00kr.fap` to `/ext/apps/Games/` on your Flipper Zero's SD card via qFlipper or microSD reader.
 3. Launch **Sp00kR** from **Apps → Games** on your Flipper Zero.
 
@@ -91,8 +134,8 @@ ufbt launch
 
 ## Credits & Acknowledgments
 
-* **Original Concept & Hardware Engine:** Based on [Spectre](https://github.com) by **rseufert**.
-* **Speech Synthesizer:** SAM engine from [flipperzero-text2sam](https://github.com) by **Round-Pi**.
+* **Original Concept & Hardware Engine:** Based on [Spectre](https://github.com/rseufert/spectre) by **rseufert**.
+* **Speech Synthesizer:** SAM engine from [flipperzero-text2sam](https://github.com/flipperzero-text2sam) by **Round-Pi**.
 * **Developed by:** **epvarious** & **Gemini**.
 
 ---
