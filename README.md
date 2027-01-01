@@ -121,7 +121,7 @@ You can edit or replace this file with your own custom word list—**one word or
 
 ### Building from Source (`ufbt`)
 ```bash
-git clone https://github.com
+git clone https://github.com/epvarious/sp00kr
 cd sp00kr
 ufbt
 ```
