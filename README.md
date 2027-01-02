@@ -10,8 +10,8 @@ Sp00kR combines real hardware sensor inputs (NFC, 125 kHz RFID, Sub-GHz radio RS
 
 * **Unified Spirit Energy Engine:** A shared `0–100` energy level driven by live NFC/LF reader fields, Sub-GHz frequency spikes, sudden thermal drops (`COLD SPOT`), and hardware RNG—complete with a session-wide **Entity Mood** that subtly shifts speech tone and word selection as activity builds.
 * **SAM Speech Synthesis & 2-Word Breakthroughs:** Speaks words aloud using a built-in SAM voice engine with real-time sensor modulation (`MOD`) and rare 2-word breakthrough phrases during intense energy surges.
-* **4 Built-In Dictionaries + Custom SD Word Lists:** Includes **400 built-in words** across four themed banks (`CLASSIC`, `DARK`, `SPIRIT`, `CRYPTIC`), an intelligent `AUTO` selector, a custom `SELECT` checklist mode to toggle individual banks on or off, and support for your own `words.txt` on the SD card.
-* **In-App Session Log Viewer:** Logs timestamped words, energy/surge readings, temperature, cold-spot flags, and active banks to `/ext/apps_data/sp00kr/session_log.txt`, with a built-in pop-up viewer to browse or clear logs directly on your Flipper.
+* **4 Built-In Dictionaries + Custom SD Word Lists:** Vocabulary includes over **500 built-in words** across four themed banks (`CLASSIC`, `DARK`, `SPIRIT`, `CRYPTIC`), an intelligent `AUTO` selector, a custom `SELECT` checklist mode to toggle individual banks on or off, and support for your own `words.txt` on the SD card.
+* **In-App Session Log Viewer:** Logs timestamped words, energy/surge readings, temperature, cold-spot flags, and active banks to `/ext/apps_data/sp00kr/session_log.txt`, with a built-in pop-up mini viewer to browse or clear logs directly from your Flipper.
 * **Reactive Skull Animations:** Features reactive chattering pixel-art skulls across tabs (toggleable via `GFX`).
 
 ---
@@ -84,6 +84,8 @@ Displays incoming words with a live audio waveform, a reactive chattering skull,
 * **Up / Down:** Quick-adjust SAM **Pitch** (`40–150`).
 * **Hold Up / Down:** Quick-adjust SAM **Speed** (`50–130`).
 
+> **Field Note:** Not every presence communicates the same way. **SENSE** feels out magnetic fields and cold spots, **BOX** scans raw radio static, and **VOICE** waits for direct questions—if things seem quiet, switch tabs and try another frequency!
+
 ### 4. `CFG` — Voice & Investigation Settings
 All settings save automatically to `/ext/apps_data/sp00kr/sam_config.bin` on exit.
 * **Rows 0–3 (`PITCH`, `SPEED`, `MOUTH`, `THROAT`):**
@@ -99,6 +101,10 @@ All settings save automatically to `/ext/apps_data/sp00kr/sam_config.bin` on exi
   * **OK:** Toggle setting on or off (`MOD` = sensor voice modulation, `LOG` = SD logging, `VIB` = haptic feedback, `GFX` = skull graphics).
   * **Hold OK on `LOG`:** Open the **Session Log Viewer** (`Up`/`Down` to scroll last 16 entries, `Left`/`Right` to toggle time/word vs. sensor/bank details, **Hold OK twice** to clear the log file, `Back` or `OK` to close).
 * **Hold Back (Twice) on `CFG`:** Restore all settings to factory defaults.
+
+> **Quick Tuning Tips:**
+> - **Dialing In the Signal:** Every location has its own baseline noise. Too quiet in a dead room? Bump **FLUX** up (`HIGH` or `RND`) to boost sensitivity; too chatty near Wi-Fi routers, smart meters, or electronics? Dial **FLUX** down to `LOW` or `OFF` and rely on **SENSE** baseline resets or direct **VOICE** questions. Leave **MOD** on for sensor-warped voices, and check **LOG** anytime to review timestamped spikes from your session.
+> - **Mix your vocabulary:** Use **AUTO** to let session mood steer word choice, or hold **OK** on **SELECT** to toggle individual word banks on and off.
 
 ---
 
@@ -142,3 +148,6 @@ ufbt launch
 
 ## Disclaimer
 Sp00kR is created for entertainment, experimentation, and paranormal investigation fun. Sensor readings reflect real RF, NFC/RFID, and thermal hardware activity on your Flipper Zero, while spirit responses are procedurally generated.
+
+Sp00kR operates strictly in passive receive and field-detection mode—it does not transmit signals over Sub-GHz, NFC, or 125 kHz RFID.
+
